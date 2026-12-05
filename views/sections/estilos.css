@@ -1,0 +1,74 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #9fc7aa;
+}
+
+.contenido {
+    padding: 60px 15px 0;
+}
+
+.menu-principal {
+    background-color: #07439b;
+}
+
+.encabezado-tabla {
+    th {
+        background-color: #07439b;
+        color: white;
+    }
+}
+
+.texto-aula {
+    color: #08aca6;
+}
+
+.titulo, .encabezado-tarjeta h3 {
+    color: #07439b;
+}
+
+.tarjeta {
+    border: none;
+    border-radius: 15px;
+
+    & > .encabezado-tarjeta {
+        background-color: white;
+        border-bottom: 3px solid #08aca6;
+        border-radius: 15px 15px 0 0;
+    }
+
+    & > .pie-tarjeta {
+        background-color: white;
+        border-radius: 0 0 15px 15px;
+    }
+}
+
+.boton {
+    border-radius: 20px;
+    padding-inline: 18px;
+}
+
+.boton-principal {
+    background-color: #128f8b;
+    border-color: #128f8b;
+
+    &:hover {
+        background-color: #0e7572;
+        border-color: #0e7572;
+    }
+}
+
+.tabla-alumnos {
+    tbody tr:hover td {
+        background-color: #e3f4f3;
+    }
+}
+
+.campo {
+    border-radius: 10px;
+    background-color: #f5f6fa;
+
+    &:focus {
+        border-color: #08aca6;
+        box-shadow: 0 0 0 3px rgba(8, 172, 166, 0.25);
+    }
+}

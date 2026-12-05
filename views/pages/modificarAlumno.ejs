@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+    <%- include('../sections/head'); %>
+    <body class="d-flex flex-column min-vh-100">
+        <main>
+            <div class="container contenido">
+                <%- include('../sections/menu'); %>
+
+                <div class="row mt-4 mb-5">
+                    <div class="col-2"></div>
+                    <div class="col-8">
+                        <form action="/modificarAlumno" method="post">
+                            <% alumno.forEach((alumno) => { %>
+                                <div class="card tarjeta shadow">
+                                    <div class="card-header encabezado-tarjeta">
+                                        <h3 class="mb-0">Modificar Alumno</h3>
+                                    </div>
+                                    <div class="card-body p-4">
+                                        <div class="row">
+                                            <div class="col-md-12 mb-3">
+                                                <label class="form-label fw-semibold" for="idAlumno">ID</label>
+                                                <input type="text" class="form-control campo"
+                                                    readonly="true" name="idAlumno" id="idAlumno"
+                                                    value="<%=alumno.idAlumno%>" />
+                                            </div>
+                                            <div class="col-md-6 mb-3">
+                                                <label class="form-label fw-semibold" for="nombreAlumno">Nombre</label>
+                                                <input type="text" class="form-control campo"
+                                                    name="nombreAlumno" id="nombreAlumno"
+                                                    value="<%= alumno.nombreAlumno %>"
+                                                    placeholder="Nombre del alumno"/>
+                                            </div>
+                                            <div class="col-md-6 mb-3">
+                                                <label class="form-label fw-semibold" for="apellidosAlumno">Apellidos</label>
+                                                <input type="text" class="form-control campo"
+                                                    name="apellidosAlumno" id="apellidosAlumno"
+                                                    value="<%= alumno.apellidosAlumno %>"
+                                                    placeholder="Apellidos del alumno"/>
+                                            </div>
+                                            <div class="col-md-6 mb-3">
+                                                <label class="form-label fw-semibold" for="gradoAlumno">Grado</label>
+                                                <input type="text" class="form-control campo"
+                                                    name="gradoAlumno" id="gradoAlumno"
+                                                    value="<%= alumno.gradoAlumno %>"
+                                                    placeholder="Grado (1 a 6)"/>
+                                            </div>
+                                            <div class="col-md-6 mb-3">
+                                                <label class="form-label fw-semibold" for="grupoAlumno">Grupo</label>
+                                                <input type="text" class="form-control campo"
+                                                    name="grupoAlumno" id="grupoAlumno"
+                                                    value="<%= alumno.grupoAlumno %>"
+                                                    placeholder="Grupo (A, B, C)"/>
+                                            </div>
+                                            <div class="col-md-6 mb-3">
+                                                <label class="form-label fw-semibold" for="nombreTutor">Nombre del tutor</label>
+                                                <input type="text" class="form-control campo"
+                                                    name="nombreTutor" id="nombreTutor"
+                                                    value="<%= alumno.nombreTutor %>"
+                                                    placeholder="Nombre del tutor"/>
+                                            </div>
+                                            <div class="col-md-6 mb-3">
+                                                <label class="form-label fw-semibold" for="telefonoTutor">Teléfono del tutor</label>
+                                                <input type="text" class="form-control campo"
+                                                    name="telefonoTutor" id="telefonoTutor"
+                                                    value="<%= alumno.telefonoTutor %>"
+                                                    placeholder="Teléfono del tutor"/>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="card-footer text-end pie-tarjeta">
+                                        <a class="btn btn-secondary boton"
+                                            href="/listarAlumnos">Cancelar</a>
+                                        <button class="btn btn-primary boton boton-principal" type="submit">
+                                            Guardar cambios
+                                        </button>
+                                    </div>
+
+                                </div>
+                            <% }); %>
+                        </form>
+                    </div>
+
+                </div>
+
+            </div>
+        </main>
+        <%- include('../sections/footer'); %>
+    </body>
+</html>

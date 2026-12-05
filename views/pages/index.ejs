@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+    <%- include('../sections/head'); %>
+    <body class="d-flex flex-column min-vh-100">
+        <main>
+            <div class="container contenido">
+                <%- include('../sections/menu'); %>
+
+                <div class="row mt-5">
+                    <div class="col-3"></div>
+                    <div class="col-6">
+                        <div class="card tarjeta shadow text-center p-5 mt-4">
+                            <h1 class="fw-bold titulo">Gesti<span class="texto-aula">Aula</span></h1>
+                            <p class="text-muted">Escuela Primaria - Registro de alumnos</p>
+                            <div>
+                                <a class="btn btn-primary boton boton-principal" href="/listarAlumnos">Ver alumnos</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+        <%- include('../sections/footer'); %>
+    </body>
+</html>
